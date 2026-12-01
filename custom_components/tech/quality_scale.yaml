@@ -282,9 +282,11 @@ rules:
   entity_category:
     status: done
     comment: >-
-      The entities that write to a menu are CONFIG (button, number, select,
-      switch) and the diagnostic readings are DIAGNOSTIC (the zone and tile
-      battery, signal strength, window and zone-state sensors).
+      Buttons and selects that write to a menu are CONFIG, and the zone and
+      tile battery, signal strength, window and zone-state sensors are
+      DIAGNOSTIC. Tile readings, menu numbers and menu switches carry no
+      category, so the controller's temperatures, set points and circuit
+      switches show on area pages and auto-generated dashboards.
   entity_device_class:
     status: done
     comment: >-

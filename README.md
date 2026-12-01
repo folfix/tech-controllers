@@ -1,5 +1,8 @@
 # :jigsaw: TECH Controllers integration for Home Assistant
 
+> [!NOTE]
+> This is a fork of [mariusz-ostoja-swierczynski/tech-controllers](https://github.com/mariusz-ostoja-swierczynski/tech-controllers) with one change: tile readings (temperatures, valves, pumps), menu numbers and menu switches carry no entity category, so they show on area pages and auto-generated dashboards. Battery and signal sensors stay diagnostic, menu buttons and selects stay configuration. Releases are tagged after the upstream version with a fourth number, for example `v3.1.0.1`.
+
 [![GitHub Release][releases-shield]][releases]
 [![GitHub Activity][commits-shield]][commits]
 [![License][license-shield]](LICENSE)

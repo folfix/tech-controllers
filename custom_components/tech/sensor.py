@@ -1226,8 +1226,6 @@ class ZoneStateSensor(BinarySensorEntity, ZoneSensor):  # type: ignore[misc]
 class TileSensor(TileEntity, CoordinatorEntity[TechCoordinator]):
     """Representation of a TileSensor."""
 
-    _attr_entity_category = EntityCategory.DIAGNOSTIC
-
     def get_state(self, device: dict[str, Any]) -> Any:
         """Get the state of the device."""
 
@@ -1295,6 +1293,7 @@ class TileTemperatureBatterySensor(TileSensor, SensorEntity):
     """Representation of a Tile Temperature Battery Sensor."""
 
     _attr_has_entity_name = True
+    _attr_entity_category = EntityCategory.DIAGNOSTIC
 
     _attr_native_unit_of_measurement = PERCENTAGE
     _attr_device_class = SensorDeviceClass.BATTERY
@@ -1347,6 +1346,7 @@ class TileTemperatureSignalSensor(TileSensor, SensorEntity):
     """Representation of a Tile Temperature Signal Sensor."""
 
     _attr_has_entity_name = True
+    _attr_entity_category = EntityCategory.DIAGNOSTIC
 
     _attr_native_unit_of_measurement = PERCENTAGE
     _attr_state_class = SensorStateClass.MEASUREMENT

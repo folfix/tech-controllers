@@ -258,8 +258,6 @@ async def async_setup_entry(
 class TileBinarySensor(TileEntity, BinarySensorEntity):
     """Base class for Tech tiles that expose binary sensor semantics."""
 
-    _attr_entity_category = EntityCategory.DIAGNOSTIC
-
     def get_state(self, device: dict[str, Any]) -> Any:
         """Return the raw binary state extracted from ``device`` data."""
 
